@@ -13,13 +13,13 @@ dependencies = [
 
 [[package]]
 name = "aln-coord"
-version = "0.2.5"
-source = "git+https://github.com/Dfam-consortium/dfam-lib?tag=0.2.5#fe73b50f0282154f568ac847c4e48db1a5234b35"
+version = "0.3.0"
+source = "git+https://github.com/Dfam-consortium/dfam-lib?tag=0.3.0#2072a1b1f9f407916a1c37a5eed53f6161b4d3dd"
 
 [[package]]
 name = "aln-core"
-version = "0.2.5"
-source = "git+https://github.com/Dfam-consortium/dfam-lib?tag=0.2.5#fe73b50f0282154f568ac847c4e48db1a5234b35"
+version = "0.3.0"
+source = "git+https://github.com/Dfam-consortium/dfam-lib?tag=0.3.0#2072a1b1f9f407916a1c37a5eed53f6161b4d3dd"
 dependencies = [
  "aln-coord",
  "thiserror",
@@ -52,8 +52,8 @@ checksum = "a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6"
 
 [[package]]
 name = "dfam-stk-io"
-version = "0.2.5"
-source = "git+https://github.com/Dfam-consortium/dfam-lib?tag=0.2.5#fe73b50f0282154f568ac847c4e48db1a5234b35"
+version = "0.3.0"
+source = "git+https://github.com/Dfam-consortium/dfam-lib?tag=0.3.0#2072a1b1f9f407916a1c37a5eed53f6161b4d3dd"
 dependencies = [
  "aln-coord",
  "aln-core",
@@ -92,7 +92,7 @@ dependencies = [
 
 [[package]]
 name = "ram-cli"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "aln-core",
  "dfam-stk-io",
@@ -101,7 +101,7 @@ dependencies = [
 
 [[package]]
 name = "ram-core"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "aln-coord",
  "aln-core",
